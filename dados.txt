@@ -1,11 +1,12 @@
 Dados do aluno
 
--Primeiro Nome:
--Profissão:
--Cidade:
--O que faz nas horas vaga:
--Feedback sobre o curso Qualidade de Software:
--Feedback sobre a plataforma de estudo da EBAC:
+-Primeiro Nome: Jaqeline Andrade Rosa
+-Profissão:Técnica de enfermagem
+-Cidade:GYN
+-O que faz nas horas vaga:Musicista
+-Feedback sobre o curso Qualidade de Software: ótimo
+-Feedback sobre a plataforma de estudo da EBAC:Muito bom, as vezes sinto falta do mobile
+
 
 Obrigado!!!
 
